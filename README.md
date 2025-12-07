@@ -1,2 +1,2 @@
-# 1ZHERV
-Repositary for 1ZHERV excersises
+# 1ZHERVMain
+Main 1ZHERV repositary
