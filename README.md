@@ -1,2 +1,2 @@
 # 1ZHERVMain
-Main 1ZHERV repositary
+Main 1ZHERV repository
